@@ -364,51 +364,52 @@ The earlier documentation run recorded two passing unit tests and successful Pyt
 
 The built-in batch demonstration scanned 10 rows, flagged 3 and did not flag 7. This selected example is not a representative fraud prevalence estimate. Replay demonstration processed 30 transactions with zero flags; it is not a live bank feed.
 
-## Dashboard screenshots
 
-### Overview
+## Project Screenshots
 
-![Overview](screenshots/overview.webp)
+### 1. Fraud Monitoring Overview
 
-### Model evaluation
+![Overview](screenshots/overview.png)
 
-![Model evaluation](screenshots/model_performance.webp)
+### 2. Model Evaluation
 
-### Legitimate transaction
+![Model Evaluation](screenshots/model_performance.png)
 
-![Legitimate transaction](screenshots/Legitimate.webp)
+### 3. Legitimate Transaction Detection
 
-### Flagged transaction
+![Legitimate Transaction](screenshots/Legitimate.png)
 
-![Flagged transaction](screenshots/fraudulent.webp)
+### 4. Fraudulent Transaction Detection
 
-### Batch screening
+![Fraudulent Transaction](screenshots/fraudulent.png)
 
-![Batch screening](screenshots/batch_prediction.webp)
+### 5. Batch Transaction Screening
 
-### Threshold lab
+![Batch Prediction](screenshots/batch_prediction.png)
 
-![Threshold lab](screenshots/threshold.webp)
+### 6. Threshold Optimization Lab
 
-### Explainable AI
+![Threshold Lab](screenshots/threshold.png)
 
-![Explainable AI](screenshots/shap.webp)
+### 7. Explainable AI (SHAP)
 
-### Class imbalance
+![Explainable AI](screenshots/shap.png)
 
-![Class imbalance](screenshots/imbalance.webp)
+### 8. Class Imbalance Analysis
 
-### Financial impact
+![Class Imbalance](screenshots/imbalance.png)
 
-![Financial impact](screenshots/financial.webp)
+### 9. Financial Impact Analysis
 
-### Live simulation
+![Financial Impact](screenshots/financial.png)
 
-![Live simulation](screenshots/simulation.webp)
+### 10. Live Transaction Simulation
 
-### Transaction history
+![Live Simulation](screenshots/simulation.png)
 
-![Transaction history](screenshots/history.webp)
+### 11. Transaction History
+
+![Transaction History](screenshots/history.png)
 
 ## Project report
 
