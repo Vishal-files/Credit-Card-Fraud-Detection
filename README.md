@@ -411,9 +411,9 @@ The built-in batch demonstration scanned 10 rows, flagged 3 and did not flag 7. 
 
 ![Transaction History](screenshots/history.png)
 
-## Project report
+## Project Report
 
-[FraudShield project report (PDF)](project_report.pdf) — place the PDF alongside this README.
+[View FraudShield Project Report (PDF)](reports/project_report.pdf)
 
 ## References
 
