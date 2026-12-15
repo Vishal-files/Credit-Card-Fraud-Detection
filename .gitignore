@@ -1,0 +1,51 @@
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# macOS files
+.DS_Store
+
+# AI development tools
+.agents/
+.claude/
+.github/modernize/
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Dataset and generated transaction samples
+data/**/*.csv
+
+# Trained machine learning models
+models/*.joblib
+models/*.pkl
+
+# Local database files
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Generated validation data
+reports/validation_*.csv
+
+# Temporary files
+*.log
+*.tmp
+
+# Preserve empty folders
+!.gitkeep
